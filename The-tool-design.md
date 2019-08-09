@@ -1,4 +1,4 @@
-[`Back`](https://github.com/henkvancann/bird/wiki/Definition-of-roles) - [`Forward`](https://github.com/henkvancann/bird/wiki/Vision-incorporated-in-Bird)
+[`Back`](https://github.com/blockchainbird/bird/wiki/Definition-of-roles) - [`Forward`](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird)
 
 The only meaningful application of open public blockchains that add something to what we've already had in federated databases is the extra level of guarantee it can offer. That's why 95%+ of the projects, labeled as blockchain, are pointless. You are crazy to use a blockchain if its necessity is not deducted from your design principles and building blocks needed to implement those principles.
 
