@@ -26,5 +26,3 @@ Or use this list to go through the Design process:\
 
 [Definition of roles and tasks](https://github.com/henkvancann/bird/wiki/Definition-of-roles)
 
-[Sprint 0](https://github.com/henkvancann/bird/wiki/Sprint0:-setup-collaboration-July-2019)
-
