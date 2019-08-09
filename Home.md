@@ -17,7 +17,7 @@ Or use this list to go through the Design process:\
 [Definition of roles and tasks](https://github.com/blockchainbird/bird/wiki/Definition-of-roles)\
 [The tool design](https://github.com/blockchainbird/bird/wiki/The-bird-tool)\
 [Vision incorporated in Bird](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird)\
-[Entity Relationship Model](https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model)
+[Entity Relationship Model](https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart)
 
 ## Project Bird
 [Stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
