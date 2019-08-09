@@ -4,7 +4,7 @@ The only meaningful application of open public blockchains that add something to
 
 What are we doing?:
 We are looking for mistrust. Mistrust is good.\
-<*> _If you trust the situation, take a database to improve and innovate._
+`*` _If you trust the situation, take a database to improve and innovate._
 
 Why are we looking for mistrust? Because eliminating the trust factor is a **unique feature** of open, public, distributed, censorship free blockchains. 
 
