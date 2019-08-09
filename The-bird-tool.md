@@ -2,8 +2,10 @@
 
 The only meaningful application of open public blockchains that add something to what we've already had in federated databases is the extra level of guarantee it can offer. That's why 95%+ of the projects, labeled as blockchain, are pointless. You are crazy to use a blockchain if its necessity is not deducted from your design principles and building blocks needed to implement those principles.
 
-What are we doing:
-A. We are looking for mistrust. Mistrust is good. If you trust the situation, take a database to improve and innovate.
+What are we doing?:
+We are looking for mistrust. Mistrust is good.\
+<*> _If you trust the situation, take a database to improve and innovate._
+
 Why are we looking for mistrust? Because eliminating the trust factor is a **unique feature** of open, public, distributed, censorship free blockchains. 
 
 Listen up: they are able to serve as a platform of trust. 
