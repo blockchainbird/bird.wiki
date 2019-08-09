@@ -1,4 +1,4 @@
-[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-bird-tool)
+[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-tool-design)
 # Roles #
 Written down in a result-driven manner.
 
@@ -93,4 +93,4 @@ Generalistic overview and hands-on attitude has produced a working MVP that adhe
 
 _Note that we will split the activities for customers and development and maintenance of the bird tool._
 
-[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-bird-tool)
+[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-tool-design)
