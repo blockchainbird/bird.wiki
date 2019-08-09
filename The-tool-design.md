@@ -53,4 +53,4 @@ If not, why wouldn't we be using a database.
 3. The role of the Notary must be organized decentralized.
 ![Decentralised notary for verification](https://i.ibb.co/kKFM7xK/bird-decen-notary.png)
 
-[`Back`](https://github.com/henkvancann/bird/wiki/Definition-of-roles) - [`Forward`](https://github.com/henkvancann/bird/wiki/Vision-incorporated-in-Bird)
+[`Back`](https://github.com/blockchainbird/bird/wiki/Definition-of-roles) - [`Forward`](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird)

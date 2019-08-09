@@ -1,4 +1,4 @@
-[`Back`](https://github.com/henkvancann/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart)
+[`Back`](https://github.com/blockchainbird/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart)
 
 `Written by: product owner`\
 `Date: July 5th, 2019`
@@ -7,7 +7,7 @@
 
 # Adhere to design principles
 
-See also: https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model
+See also: https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model
 
 ## Definitions
 CRUD features
@@ -184,4 +184,4 @@ Open public blockchain implies **no censorship allowed**
 **Action:** Install one notary per Trust Network with at least one person fulfilling that role\
 **Result:** Notary installed
 
-[`Back`](https://github.com/henkvancann/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart)
+[`Back`](https://github.com/blockchainbird/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart)

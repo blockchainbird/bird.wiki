@@ -1,4 +1,4 @@
-[`Back`](https://github.com/henkvancann/bird/wiki/Vision-incorporated-in-Bird) - [`Forward`](https://github.com/henkvancann/bird/wiki)
+[`Back`](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird) - [`Forward`](https://github.com/blockchainbird/bird/wiki)
 
 id = a natural person and individual\
 seed = 12 to 25 word mnemonic that creates a master key of a multisign HD wallet (BIP39, BIP44, etc)\
@@ -53,4 +53,4 @@ _* is a volunteer the same concept as a natural person? Or can it be a natural p
 
 *What the point of proving 'Open Data'? _Changes over time_ in Open Data can be proved.
 
-[`Back`](https://github.com/henkvancann/bird/wiki/Vision-incorporated-in-Bird) - [`Forward`](https://github.com/henkvancann/bird/wiki)
+[`Back`](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird) - [`Forward`](https://github.com/blockchainbird/bird/wiki)

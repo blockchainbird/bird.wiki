@@ -1,4 +1,4 @@
-[`Back`](https://github.com/henkvancann/bird/wiki) - [`Forward`](https://github.com/henkvancann/bird/wiki/The-bird-tool)
+[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-bird-tool)
 # Roles #
 Written down in a result-driven manner.
 
@@ -50,7 +50,7 @@ _In the near future the notary role could get fully decentralised and automated.
 2. Want to verify open public blockchain provers of snapshots
 
 Explanation how these `verifier`, `notary` and 'prover' roles interact:\
-https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart#flowchart-proving-and-verifying
+https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart#flowchart-proving-and-verifying
 
 ## ALL
 1. Use a key chain / wallet to sign  
@@ -81,7 +81,7 @@ Our scope will be multiple client-organisations. The architecture of bird tool a
     3. design process and timing of the snapshot proofs, signatures of provers
 
 ### product owner bird
-KISS approach has created a MVP in all [stages of development](https://github.com/henkvancann/bird/wiki/Stages-of-development)
+KISS approach has created a MVP in all [stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
 
 ### scrum master bird
 Generalistic overview and hands-on attitude has produced a working MVP that adheres to the _definition of done_
@@ -93,4 +93,4 @@ Generalistic overview and hands-on attitude has produced a working MVP that adhe
 
 _Note that we will split the activities for customers and development and maintenance of the bird tool._
 
-[`Back`](https://github.com/henkvancann/bird/wiki) - [`Forward`](https://github.com/henkvancann/bird/wiki/The-bird-tool)
+[`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-bird-tool)
