@@ -1,0 +1,96 @@
+[`Back`](https://github.com/henkvancann/bird/wiki) - [`Forward`](https://github.com/henkvancann/bird/wiki/The-bird-tool)
+# Roles #
+Written down in a result-driven manner.
+
+## Definitions
+snapshot
+: an export of a set of digital data in a human readable form, may be structured
+
+hash
+: a fixed length digital proof of any set of data of arbitrary length
+
+pointer
+: a unique key that points back to a snapshot that may or may not be publicly available
+
+KISS
+: Keep it Simple, Stupid
+
+Trust network
+: Any (group of) individual(s) and/or organisation(s) that wants to be part of a chain or network to offer an extra layer of guarantee by using the platform of trust (here: _Bird_)
+
+MVP
+: Minimum viable product. Note: for every development phase, there will a another _definition of done_
+
+## THEY
+The scope of a client's organisation might narrow, within an organisation, or covering a much wider spectrum of the supply chain the client organisation is in. We call that a 
+
+## customer
+1. Believes in our approach and pays for our service
+2. Grants access based on internal and external roles
+3. Decides on who proofs, the snapshot definitions at hand and timing of those proofs
+
+## prover
+1. Wants to - or has to create an snapshot of a set of digital data the `prover` is responsible for a any point in time
+2. He/she proves, signs and timestamps that snapshot on open public blockchains resulting in a hash pointing back to the snapshot
+3. The `prover` offers the snapshot and the hash pointer to the `notary` and 
+4. The `prover` offers his public signing keys to a certain group of people and / or publicly
+
+## notary
+1. Autorisations have been managed correctly
+2. Receives snapshots and hash pointers
+3. Regularly checks whether 
+* * the sigs are verifiable
+*  * the snapshot produces the same hash
+4. Serves snapshot to authorised `verifiers`
+
+_In the near future the notary role could get fully decentralised and automated. For now the notary is a human controlled job that can be automated under his/hers responsibility._
+
+## verifier
+1. Wants to verify open public blockchain signatures
+2. Want to verify open public blockchain provers of snapshots
+
+Explanation how these `verifier`, `notary` and 'prover' roles interact:\
+https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart#flowchart-proving-and-verifying
+
+## ALL
+1. Use a key chain / wallet to sign  
+2. Use open source hash functions to (re)generate proofs 
+3. Use the bird explorer: to Explore the blockchain using filters and select one or more proofs
+
+
+## WE
+Our scope will be multiple client-organisations. The architecture of bird tool and bcws method has to comply with security and privacy rules of all clients.
+
+### Contract manager
+1. Grants personal invoice codes based on excel sheet with all grants
+2. Collects weekly reports
+3. Links to the right wiki-pages for the procedure
+
+
+### Implementer bcws
+1. Has found paying `customers`, willing to implement the bird solution
+2. Has educated `provers`, `verifiers` and `notaries` and tested:
+    1. fundamental bitcoin and blockchain knowledge
+    2. key management, using a cold store: signing and sending transactions
+    3. hashing using open source software
+    4. bird explorer usage
+    5. verified proofs, manual check that historical source data hash and freshly produced snapshot hash are identical
+3. Has found mistrust in the `customers` supply chain and has put an extra layer of guarantee over it, by enforcing customers mandate to
+    1. assign provers
+    2. define snapshots
+    3. design process and timing of the snapshot proofs, signatures of provers
+
+### product owner bird
+KISS approach has created a MVP in all [stages of development](https://github.com/henkvancann/bird/wiki/Stages-of-development)
+
+### scrum master bird
+Generalistic overview and hands-on attitude has produced a working MVP that adheres to the _definition of done_
+
+### storyteller bird
+* Uses bird explorer backend
+* Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the prover's function will be presented
+* Geolocation ready solution has been delivered
+
+_Note that we will split the activities for customers and development and maintenance of the bird tool._
+
+[`Back`](https://github.com/henkvancann/bird/wiki) - [`Forward`](https://github.com/henkvancann/bird/wiki/The-bird-tool)

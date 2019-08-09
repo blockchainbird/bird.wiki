@@ -1,0 +1,187 @@
+[`Back`](https://github.com/henkvancann/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart)
+
+`Written by: product owner`\
+`Date: July 5th, 2019`
+***
+![Proof and verify process - high level](https://i.ibb.co/3hbXHWJ/bird-proof-verify2.png)
+
+# Adhere to design principles
+
+See also: https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model
+
+## Definitions
+CRUD features
+: Create, Read, Update and Delete protocol functionality of Bird of all kinds of objects and attributes.
+
+Volunteer (organisation)
+: an individual or an organisation of individuals that currently does not actively participate in a Trust network, but still wants to proof for the sake of the Trust network's objectives.
+
+Trust narrative
+: the way we express the extra layer of guarantee in all its aspects (e.g. a map, a pie chart or blinking circles in a graph)
+
+Trust attestation
+: a contribution to a narrative (can be done by prover, notary, verifier, anyone)
+
+Reputation in Bird
+: anyone can conclude reputation from narratives
+
+**To do:**
+> write down CRUD features of Bird, and connect to the\
+> use cases of a roles working with Bird
+
+## Clusters and deduction of vision
+Three clusters of design principles behind open public blockchains are:
+1. Immutability -> decentralisation, consensus model
+2. Self-Sovereignty -> free to step in, free to step out, any time, with privacy
+3. Efficiency -> an extra layer of guarantee and keep it simple
+
+Andreas Antonopoulos covers five pillars of open blockchains:  [open, public, borderless, neutral, and censorship resistant](https://www.youtube.com/watch?v=qlAhXo-d-64), which can be categorized in 1. or 2.
+
+## Building blocks
+
+### Consensus
+Bird is open source software and should be freely available and not controlled by any party. _Immutability_ is protected by a carefully designed prisoners dilemma or 'Nash equilibrium' that we're able to improve over time.
+**To do:**
+> The consensusmodel of Bird elections and tactical and operational choices 
+
+### Signees
+Bird considers real individuals as signees. Any relationship or group behavior apart from those explicitly offered in the core _Bird_ protocol, has to be managed separately from Bird.
+
+> Example: Suppose an individual is appointed as signee in a certain role by an organisation that takes part in a _Trust Network_. If this individual does not follow the marching orders from their organisation, Bird will neutrally observe that fact. The individual has a full mandate in Bird. If an organisation wants to get rid of a role / individual, they have to use the _CRUD-features_ of Bird.
+
+Any one should be able to use bird as a proofing tool\
+Anyone should be able to verify _Bird_ proofs\
+Anyone should be able to choose an established _trust network_ to proof to
+
+### Freedom
+Bird opposes favoritism and offers features to counteract against favoritism\
+Anyone should be able to join and leave bird proofing and verification at any time, with respect to the design principles of _Bird_ and open public blockchains.
+Anyone should be able to join and leave a _Trust Network_, with respect to the design principles of that Trust Network, _Bird_ and open public blockchains.
+
+Bird acknowledges the GPDR and sticks to its principles. 
+
+**However Bird is not able to follow [preliminary EU guidelines](https://www.eublockchainforum.eu/sites/default/files/reports/20181016_report_gdpr.pdf)** that, in our opinion, currently have fundamental flaws, regarding public private encryption, wallet management and identity. We have expressed a quite different opinion about this topic, but our comments have not been answered to, yet (July 2019).
+
+> Example: anyone leaving can have its connections to public keys on blockchains undone, the right to be forgotten, but cannot ask the impossible to have those transactions removed from the bitcoin blockchain
+
+### Clarity and simplicity
+No confusion should be introduced by any measure to increase self sovereignty and immutability over the central objective of Bird: to deliver an extra layer of guarantee. 
+
+> Example: _economic consensus_ is good enough: if an adversary is willing to frustrate the process at high costs, so be it, and users of Bird will have to deal with it. What doesn't kill you makes you stronger.
+
+### No censorship
+Open public blockchain implies **no censorship allowed**
+1. a trust network choose narratives that match their objectives
+2. anyone can conclude reputation from narratives
+3. bird chooses narratives to express all trust networks
+
+
+#### Choices
+- Verification is a role agnostic activity of an individual
+- Bird permits Trust networks to enforce a role based Volunteer. That means only a committal join is possible. If the Trust Network allows Volunteers to join non-committing, than a Volunteer can join the Trust Network with a void role.
+
+`Volunteering is quite different from non-commiting. To volunteer could imply mandatory choices and activities.`
+
+## Wallet
+### CRUD
+#### Create
+**Action:** Create with peppered 'group key'\
+**Result:** Wallet Proofer-Device-ID created and backup seed available
+
+**Action:** Backup seed\
+**Result:** 3 copies on 2 different media and 1 other geo location
+
+**Action:** Restore seed :  buy a little Crypto -> restore seed on same device -> check public keys / balance\
+**Result:** Wallet Proofer-Device-ID with tested restored seed
+
+**Action:** Sign transaction\
+**Result:** Raw transaction 
+
+**Action:** Send transaction\
+**Result:** Raw transaction broadcasted
+
+#### Read
+**Action:** Check transactions\
+**Result:** Verified personal transactions
+
+#### Update
+**Action:** Change Role in wallet? \
+**Result:** Proofer-Device-ID updated?
+
+**Action:** Kill switch Role in Wallet device\
+**Result:** Proofer-Device-ID role withdrawn by Organisation
+
+#### Delete
+**Action:** Wipe device\
+**Result:** Wallet device reusable
+
+**Action:** Wipe seed in backup-locations and wipe Wallet device\
+**Result:** Wallet device reusable and Proofer-Device-ID deleted
+
+## Organization
+### CRUD
+#### Create
+**Action:** Request for attestation from (legal?) representatives of the organisation\
+**Result:** Request granted or not granted, attestation provided or not.
+
+**Action:** Check if request is granted and correct attestation is provided.\
+**Result:** Organisation is created and distributed by the notary
+
+![](https://i.ibb.co/b2hn0Fs/Notary-Create-new-org-volunteer.png)
+
+#### Read
+
+#### Update
+
+#### Delete
+**Action:** Request for attestation from (legal?) representatives of the organisation\
+**Result:** Request granted or not granted, attestation provided or not.
+
+**Action:** Check if request is granted and correct attestation is provided.\
+**Result:** Organization is disabled by the notary, all wallets attached to the organization are disabled
+
+![](https://i.ibb.co/7nssLzw/Notary-Delete-org-volunteer.png)
+
+## Notary
+### CRUD
+#### Create
+**Action:** Install one notary per Trust Network with at least one person fulfilling that role\
+**Result:** Notary installed
+
+**Action:** Create founding organisations of the Trust Network with at least one person fulfilling the representative role per organisation\
+**Result:** Trust Network installed with orgs
+
+**Action:** Accept founding individuals of the Trust Network with at least one person fulfilling the representative role per organisation\
+**Result:** Trust Network installed with orgs
+
+#### Read
+**Action:** Log of activities and decisions\
+**Result:** Verification of tasks
+
+**Action:** Status Report Trust Network
+**Result:** Verification of community / eco system
+
+#### Update
+**Action:** Add individuals to an Organisation\
+**Result:** Verified members of an organisation
+
+**Action:** Remove individuals from an Organisation\
+**Result:** Verified members of an organisation
+
+**Action:** Add Organisation to the Network\
+**Result:** Trust Network up to date
+
+**Action:** Remove Organisation from the Network\
+**Result:** Trust Network up to date
+
+**Action:** Add Individuals to the Network\
+**Result:** Trust Network up to date
+
+**Action:** Remove Individuals from the Network\
+**Result:** Trust Network up to date
+
+#### Delete
+**Action:** Install one notary per Trust Network with at least one person fulfilling that role\
+**Result:** Notary installed
+
+[`Back`](https://github.com/henkvancann/bird/wiki/The-bird-tool) - [`Forward`](https://github.com/henkvancann/bird/wiki/Entity-Relationship-Model-and-Flowchart)
