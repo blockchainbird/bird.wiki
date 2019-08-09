@@ -22,7 +22,5 @@ Or use this list to go through the Design process:\
 ## Project Bird
 [Stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
 
-[Clockify time registration](https://github.com/blockchainbird/bird/wiki/How-to-register-time)
-
-[Definition of roles and tasks](https://github.com/blockchainbird/bird/wiki/Definition-of-roles)
+[Definition of roles and tasks](https://github.com/blockchainbird/bird/wiki/Definition-of-roles-and-tasks)
 
