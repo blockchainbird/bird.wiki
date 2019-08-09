@@ -7,7 +7,7 @@ Welcome to the bird wiki!
 ## Design
 
 To read through the wiki as a functional or technical collaborator follow the `Back` and `Forward`links on the pages.
-Or use this list to go through the Design process:\
+Or use this list to go through the Design process:
 1. [Definition of roles and tasks](https://github.com/blockchainbird/bird/wiki/Definition-of-roles-and-tasks)
 2. [The tool design](https://github.com/blockchainbird/bird/wiki/The-tool-design)
 3. [Vision incorporated in Bird](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird)
