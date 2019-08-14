@@ -25,6 +25,7 @@ m role n id\
 ![](https://i.ibb.co/Jsp7CZd/ER-Diagram-Blockchain-Bird.png)
 _question(s):_\
 _* is a volunteer the same concept as a natural person? Or can it be a natural person and an organization?_
+_HvC: for the time being, yes a volunteer is a natural person, but in the end we might want to offer this as a dashboard switch for Trust Networks (however it seems to be complicated functonality, especially the UD of CRUD)_
 ## Flowchart Proving and Verifying
 ![](https://i.ibb.co/5cZjC5w/Context-Diagram.png)
 
