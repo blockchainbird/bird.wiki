@@ -54,4 +54,6 @@ _HvC: for the time being, yes a volunteer is a natural person, but in the end we
 
 *What the point of proving 'Open Data'? _Changes over time_ in Open Data can be proved.
 
+_HvC: for the time being, yes a volunteer is a natural person, but in the end we might want to offer this as a dashboard switch for Trust Networks (however it seems to be complicated functonality, especially the UD of CRUD)_
+
 [`Back`](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird) - [`Forward`](https://github.com/blockchainbird/bird/wiki)
