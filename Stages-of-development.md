@@ -64,7 +64,7 @@ DoD:
 
 ## Triggers and dependencies milestones
 
-![Bird milestones project 2020](https://i.ibb.co/tLKxKcF/Milestones-aug2019.png)
+![Bird milestones project 2020](https://i.ibb.co/HHjxSW3/Stages-of-Development.jpg)
 
 ### Explanation diagram  Milestones
 
