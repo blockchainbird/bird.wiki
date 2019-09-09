@@ -67,7 +67,7 @@ Our scope will be multiple client-organisations. The architecture of bird tool a
 3. Links to the right wiki-pages for the procedure
 
 
-### Implementer bcws
+### Implementer, e.g. BCWS.io
 1. Has found paying `customers`, willing to implement the bird solution
 2. Has educated `provers`, `verifiers` and `notaries` and tested:
     1. fundamental bitcoin and blockchain knowledge
