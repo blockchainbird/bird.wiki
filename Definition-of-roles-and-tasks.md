@@ -22,12 +22,12 @@ MVP
 : Minimum viable product. Note: for every development phase, there will a another _definition of done_
 
 ## THEY
-The scope of a client's organisation might narrow, within an organisation, or covering a much wider spectrum of the supply chain the client organisation is in. We call that a 
+The scope of a client's organisation might narrow, within an organisation, or covering a much wider spectrum of the supply chain the client organisation is in.
 
 ## customer
-1. Believes in our approach and pays for our service
+1. Believes in our approach, uses Bird for free and might pay for services via normal commercial entities and projects
 2. Grants access based on internal and external roles
-3. Decides on who proofs, the snapshot definitions at hand and timing of those proofs
+3. Decides on who proofs and creates the _snapshot_ definitions at hand and timing of those proofs
 
 ## prover
 1. Wants to - or has to create an snapshot of a set of digital data the `prover` is responsible for a any point in time
