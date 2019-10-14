@@ -57,7 +57,7 @@ Informed parties:
 The end result of a DMU for Bird is:
 The customer believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects.
 
-![](https://ibb.co/Gkn2GcZ)
+![](https://i.ibb.co/L6YtBnT/DMU-v0-1.png)
 
 
 
