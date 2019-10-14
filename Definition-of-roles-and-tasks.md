@@ -25,7 +25,7 @@ MVP
 The scope of a client's organisation might narrow, within an organisation, or covering a much wider spectrum of the supply chain the client organisation is in.
 
 ## customer
-1. Believes in our approach, uses Bird for free and might pay for services via normal commercial entities and projects
+1. Believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects
 2. Grants access based on internal and external roles
 3. Decides on who proofs and creates the _snapshot_ definitions at hand and timing of those proofs
 
