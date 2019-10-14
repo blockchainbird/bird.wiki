@@ -44,22 +44,22 @@ sell to customers
 DoD: 
 
 
-### bird wallet
+### Subsystem 0. bird wallet
 DoD: 
 
-### bird hash
+### Subsystem 1. bird hash
 DoD: 
 
-### bird transfer proof
+### Subsystem 2. bird transfer proof
 DoD: 
 
-### bird notary
+### Subsystem 3. bird notary
 DoD:  
 
-### bird explore
+### Subsystem 4. bird explore
 DoD: 
 
-### bird verify
+### Subsystem 5. bird verify
 DoD: 
 
 ## Triggers and dependencies milestones
