@@ -95,7 +95,19 @@ https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowch
 
 
 ## WE
-Our scope will be multiple client-organisations. The architecture of bird tool and bcws method has to comply with security and privacy rules of all clients.
+Our scope will be multiple client-organisations. The architecture of Bird tool and - method has to comply with security and privacy rules of all clients.
+
+### Marketing / Passionate supporter / `Pioneer`
+The marketing group of Bird consist of people that are passionate about its abilities and believes that Bird can help to make a better, fairer, more inclusive world. 
+However you can advice to use Bird for different valid reasons. These are the possible drivers:
+1. beliefs
+2. sick of pointless blockchain applications
+3. meaningful commercial blockchain applications 
+
+Bird's marketing group is created on the fly as soon as a field of application is identified and Bird is a possible solution direction or Bird can be considered to play an important role in the solution. You could also call these 'marketing' people the `pioneers`. They know that others must be convinced and can influence (parts of) the above DMU. An important milestone for `pioneers` is that the customers organisation decides to allocate resources to start exploring Bird.
+
+#### General Bird pioneers
+Apart from the marketing groups that can be formed on the fly to successfully introduce Bird to specific areas of application, donations to Bird should provide budget for marketing of the general idea of Bird towards the DMU mentioned above.
 
 ### Contract manager
 1. Grants personal invoice codes based on excel sheet with all grants
