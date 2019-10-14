@@ -48,6 +48,9 @@ DoD:
 DoD: 
 
 ### Subsystem 1. bird hash
+![Subsystem 1. bird hash Steps to wireframing](https://ibb.co/q7STzgZ)
+
+
 DoD: 
 
 ### Subsystem 2. bird transfer proof
