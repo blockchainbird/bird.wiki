@@ -48,19 +48,17 @@ Consulted parties:
 * CMO - connect to marketing budgets to ride the hype wave "blockchain, blockchain, blockchain"
 * COO - measurable and doable operational consequences
 
-
 Informed parties:
 1. CFO
 2. CIO
 
-
 The end result of a DMU for Bird is:
-The customer believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects.
+_The customer believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects._
 
 ![](https://i.ibb.co/L6YtBnT/DMU-v0-1.png)
 
 # ONCE THE DECISION IS MADE...
-In the marketing of Bird we influence the DMU, and have the DMU to consult and inform the other parties / roles. Once that has been done effectively, the next steps can be taken in assigning tasks to roles.
+(The marketing of) Bird influences the DMU, and makes sure the DMU  in turn consults and informs the other parties / roles. Once that has been done effectively, the next steps can be taken in assigning tasks to roles.
 
 ## customer
 1. **Believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects**
