@@ -59,7 +59,7 @@ The customer believes in our approach, shares our vision, uses Bird for free and
 
 ![](https://i.ibb.co/L6YtBnT/DMU-v0-1.png)
 
-#ONCE THE DECISION IS MADE...
+# ONCE THE DECISION IS MADE...
 In the marketing of Bird we influence the DMU, and have the DMU to consult and inform the other parties / roles. Once that has been done effectively, the next steps can be taken in assigning tasks to roles.
 
 ## customer
