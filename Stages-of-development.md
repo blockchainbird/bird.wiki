@@ -43,17 +43,16 @@ sell to customers
 
 DoD: 
 
-
 ### Subsystem 0. bird wallet
 DoD: 
 
 ### Subsystem 1. bird hash
-![Subsystem 1. bird hash Steps to wireframing](https://ibb.co/q7STzgZ)
-
-
+![Subsystem 1. bird hash Steps to wireframing](https://i.ibb.co/G3bLPmD/Hash-subsystem.jpg)
 DoD: 
 
 ### Subsystem 2. bird transfer proof
+![Subsystem 2. bird transfer proof Steps to wireframing](https://i.ibb.co/sbf8h1B/Proof-Notary-subsystem.jpg)
+
 DoD: 
 
 ### Subsystem 3. bird notary
