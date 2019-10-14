@@ -24,8 +24,46 @@ MVP
 ## THEY
 The scope of a client's organisation might narrow, within an organisation, or covering a much wider spectrum of the supply chain the client organisation is in.
 
+## Decision Making Unit (DMU)
+Before a customer decides to work with Bird, the decision to do so has to be prepared, made, and internalised.
+
+In the decision making process to start investigating, - trying, - testing Blockchain Bird we have specified three main roles that could have a positive influence:
+1. CEO / Board - strategic development in the supply chain
+2. Quality Manager - the extra layer of guarantee
+3. Product Manager - product innovation
+
+The _second opinion_ this DMU could ask is from an internal or external officer that has fundamental knowledge (decentralised platforms, encryption) and market knowledge (parties, products) about blockchains.
+
+
+Important features of a meaningful implementation:
+* Mistrust should be involved
+* Relevant
+* Substantial
+* Necessary
+* Urgent
+* Intrinsically financed
+
+Consulted parties:
+* End customers or Customers of the customer - implementation features in their terms
+* CMO - connect to marketing budgets to ride the hype wave "blockchain, blockchain, blockchain"
+* COO - measurable and doable operational consequences
+
+
+Informed parties:
+1. CFO
+2. CIO
+
+
+The end result of a DMU for Bird is:
+The customer believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects.
+
+
+
+
+
+
 ## customer
-1. Believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects
+1. **Believes in our approach, shares our vision, uses Bird for free and might pay for services via normal commercial entities and projects**
 2. Grants access based on internal and external roles
 3. Decides on who proofs and creates the _snapshot_ definitions at hand and timing of those proofs
 
