@@ -18,7 +18,13 @@ DoD: Mindmaps, drawings, moodboards
 DoD: More detailed and perhaps more visual version of the previous steps.
 
 ### Create public presence for blockchainbird
-DoD: 
+DoD: A) Marketing plan with a strategy to reach the bird audience as described [here](https://github.com/blockchainbird/bird/wiki/Definition-of-roles-and-tasks#decision-making-unit-dmu)
+B) Website that shows:
+1. How a bird pioneer makes the decision to choose bird as a tool for an extra layer of guarantee
+2. How to bootstrap a trustnetwork using bird
+3. How a proofing session works
+4. How bird can provide an extra layer of guarantee for a supplychain
+
 
 ### Architecture and engineering of solution
 * market research
