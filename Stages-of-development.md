@@ -24,7 +24,8 @@ B) Website that shows:
 1. How a bird pioneer makes the decision to choose bird as a tool for an extra layer of guarantee
 2. How to bootstrap a trustnetwork using bird
 3. How a proofing session works
-4. How bird can provide an extra layer of guarantee for a supplychain\
+4. How bird can provide an extra layer of guarantee for a supplychain
+
 C) Social Media Presence
 
 ### Architecture and engineering of solution
