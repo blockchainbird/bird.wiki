@@ -29,8 +29,8 @@ B) Website that shows:
 C) Social Media Presence
 
 ### Architecture and engineering of solution
-* market research
-* contact developers / founders
+* market research, find out what products are available to fit in the bird solution as a building block
+* contact developers / founders to 
 * scorecard of available building blocks
 
 DoD: three alternatives per part (see below), decisions for each building block: use, make or adapt
