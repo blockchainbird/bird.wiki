@@ -134,6 +134,9 @@ KISS approach has created a MVP in all [stages of development](https://github.co
 ### scrum master bird
 Generalistic overview and hands-on attitude has produced a working MVP that adheres to the _definition of done_
 
+### Technical Lead
+Focusses on Architecture, Engineering, Coding and documentation of the system and the step by step to keep a Bird Trust Network up and running.
+
 ### storyteller bird
 * Uses bird explorer backend
 * Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the prover's function will be presented
