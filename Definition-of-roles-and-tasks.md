@@ -142,6 +142,12 @@ Focusses on Architecture, Engineering, Coding and documentation of the system an
 * Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the prover's function will be presented
 * Geolocation ready solution has been delivered
 
+### Solution provider
+* Has solution(s) for Bird building blocks
+* Potentially has developers available to actuale code for Bird
+* Scores well on the Vision & Architecture scorecard of Bird
+
+
 _Note that we will split the activities for customers and development and maintenance of the bird tool._
 
 [`Back`](https://github.com/blockchainbird/bird/wiki) - [`Forward`](https://github.com/blockchainbird/bird/wiki/The-tool-design)
