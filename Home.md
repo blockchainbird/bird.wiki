@@ -2,7 +2,7 @@ Welcome to the bird wiki!
 
 ## Some introductory pages
 
-[Why build bird?](https://github.com/blockchainbird/bird/wiki/Why-are-we-building-The-tool-design%3F)
+[Why build bird?](https://github.com/blockchainbird/bird/wiki/Why-are-we-building-The-tool-design)
 
 ## Design
 
