@@ -15,7 +15,7 @@ Just to name a few: vested interest, lack of knowledge, eagerness, hype-riding, 
 
 At Blockchain Workspace (training fundamentals) and Blockchain Bird (training key management) we've been seeing it coming a relatively long time ago (2015) and getting out of hand from 2016. 
 
-We've been very critical, ever since, towards all the bullshit projects, crazy acquisitions and trading of worthless coins. But now we decided to switch from a negative stance to a positive stance.
+We've been very critical, ever since, towards all the bullshit projects, crazy acquisitions and trading of worthless coins. But we've just have decided to switch from a negative stance to a positive stance.
 
 ## Change
 
