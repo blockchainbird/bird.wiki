@@ -65,11 +65,11 @@ _The customer believes in our approach, shares our vision, uses Bird for free an
 2. Grants access based on internal and external roles
 3. Decides on who proofs and creates the _snapshot_ definitions at hand and timing of those proofs
 
-## prover
-1. Wants to - or has to create an snapshot of a set of digital data the `prover` is responsible for a any point in time
+## proofer
+1. Wants to - or has to create an snapshot of a set of digital data the `proofer` is responsible for a any point in time
 2. He/she proves, signs and timestamps that snapshot on open public blockchains resulting in a hash pointing back to the snapshot
-3. The `prover` offers the snapshot and the hash pointer to the `notary` and 
-4. The `prover` offers his public signing keys to a certain group of people and / or publicly
+3. The `proofer` offers the snapshot and the hash pointer to the `notary` and 
+4. The `proofer` offers his public signing keys to a certain group of people and / or publicly
 
 ## notary
 1. Autorisations have been managed correctly
@@ -83,9 +83,9 @@ _In the near future the notary role could get fully decentralised and automated.
 
 ## verifier
 1. Wants to verify open public blockchain signatures
-2. Want to verify open public blockchain provers of snapshots
+2. Want to verify open public blockchain proofers of snapshots
 
-Explanation how these `verifier`, `notary` and 'prover' roles interact:\
+Explanation how these `verifier`, `notary` and 'proofer' roles interact:\
 https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart#flowchart-proving-and-verifying
 
 ## ALL
@@ -117,16 +117,16 @@ Apart from the marketing groups that can be formed on the fly to successfully in
 
 ### Implementer, e.g. BCWS.io
 1. Has found paying `customers`, willing to implement the bird solution
-2. Has educated `provers`, `verifiers` and `notaries` and tested:
+2. Has educated `proofers`, `verifiers` and `notaries` and tested:
     1. fundamental bitcoin and blockchain knowledge
     2. key management, using a cold store: signing and sending transactions
     3. hashing using open source software
     4. bird explorer usage
     5. verified proofs, manual check that historical source data hash and freshly produced snapshot hash are identical
 3. Has found mistrust in the `customers` supply chain and has put an extra layer of guarantee over it, by enforcing customers mandate to
-    1. assign provers
+    1. assign proofers
     2. define snapshots
-    3. design process and timing of the snapshot proofs, signatures of provers
+    3. design process and timing of the snapshot proofs, signatures of proofers
 
 ### product owner bird
 KISS approach has created a MVP in all [stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
@@ -139,7 +139,7 @@ Focusses on Architecture, Engineering, Coding and documentation of the system an
 
 ### storyteller bird
 * Uses bird explorer backend
-* Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the prover's function will be presented
+* Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the proofer's function will be presented
 * Geolocation ready solution has been delivered
 
 ### Solution provider

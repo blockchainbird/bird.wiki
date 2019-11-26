@@ -37,7 +37,7 @@ _HvC: for the time being, yes a volunteer is a natural person, but in the end we
 
 ### Steps Proving
 1. create a snapshot and hash of that snapshot, results in snapshot
-2. notarise the snapshot and the provers pubkey in database table with a primary key being the hash, results in notarised snapshot
+2. notarise the snapshot and the proofers pubkey in database table with a primary key being the hash, results in notarised snapshot
 3. sign the hash in a transaction to the blockchain, results in signed hash of snapshot in the Wallet
 4. Add the public key of the signature to the notaries / public key store, results in verifiable signatures
 5. Create a transaction in the Wallet that pays enough fee to get the transaction and the Bird metadata included in a block.
@@ -46,7 +46,7 @@ _HvC: for the time being, yes a volunteer is a natural person, but in the end we
 
 ### Steps Verification
 1. Filter and select proofs with an explorer 
-2. check availability of pubkeys of `prover` at the `notary`
+2. check availability of pubkeys of `proofer` at the `notary`
 3. Check signature of public records in the keystore and open data in the snapshot database*
 4. Ask permission at the `notary` by Authentication and Authorization to get access to permissioned pub keys and permissioned snapshots.
 5. Verify signatures and snapshots manually

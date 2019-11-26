@@ -20,7 +20,7 @@ Trust narrative
 : the way we express the extra layer of guarantee in all its aspects (e.g. a map, a pie chart or blinking circles in a graph)
 
 Trust attestation
-: a contribution to a narrative (can be done by prover, notary, verifier, anyone)
+: a contribution to a narrative (can be done by proofer, notary, verifier, anyone)
 
 Reputation in Bird
 : anyone can conclude reputation from narratives
