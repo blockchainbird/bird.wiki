@@ -137,6 +137,9 @@ Generalistic overview and hands-on attitude has produced a working MVP that adhe
 ### Technical Lead
 Focusses on Architecture, Engineering, Coding and documentation of the system and the step by step to keep a Bird Trust Network up and running.
 
+### Decentralisation, voting and consensus - officer
+Focusses on Architecture and decision making within the project, the resulting toolbox and the GITbook documentation of the system. The main focus is to keep it as centralised as strictly needed and as decentralised as possible.
+
 ### storyteller bird
 * Uses bird explorer backend
 * Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the proofer's function will be presented
