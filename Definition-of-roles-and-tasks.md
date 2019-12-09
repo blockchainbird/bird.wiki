@@ -140,6 +140,8 @@ Focusses on Architecture, Engineering, Coding and documentation of the system an
 ### Decentralisation, voting and consensus - officer
 Focusses on Architecture and decision making within the project, the resulting toolbox and the GITbook documentation of the system. The main focus is to keep it as centralised as strictly needed and as decentralised as possible.
 
+This role is the litmus test of conscientious application of our own moral. Do we walk the way we talk?!
+
 ### storyteller bird
 * Uses bird explorer backend
 * Has created an impressive, creative and presentation of clickable proofs. On click a representative set of public data and the proofer's function will be presented
