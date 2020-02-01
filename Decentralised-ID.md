@@ -3,7 +3,11 @@
 Design how to practically apply Decentralised ID techniques, describe the How To's in our step by step Gitbook and add them to Bird's toolkit.
 
 # Preparatory work
-[Let's Talk Bitcoin! #386](https://letstalkbitcoin.com/blog/post/lets-talk-bitcoin-386-decentralized-identify-and-granular-identifiers) Decentralized Identity and Pairwise Identifiers
+[Let's Talk Bitcoin! #386](https://letstalkbitcoin.com/blog/post/lets-talk-bitcoin-386-decentralized-identify-and-granular-identifiers) Decentralized Identity and Pairwise Identifiers <br/>
+The [10 Principles of Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)<br/>
+[DID (Decentralized Identifier)] (https://github.com/WebOfTrustInfo/rwot10-buenosaires/blob/master/topics-andadvance-readings/did-primer.md)<br/>
+[VC (Verifiable Credential)] (https://github.com/WebOfTrustInfo/rwot10-buenosaires/blob/master/topics-andadvance-readings/verifiable-credentials-primer.md)<br/>
+[Christopher Allen] (https://www.youtube.com/watch?v=2g6KSv1aeu1)
 
 (https://w3c.github.io/did-core/)
 
