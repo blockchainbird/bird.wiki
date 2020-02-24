@@ -30,8 +30,20 @@ https://www.linkedin.com/company/accredify/
  
 # BTCR
 https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c <br/>
+
+## Kim Hamilton
 [Webminar Kim Hamilton DIDs demystified - BTCR](https://ssimeetup.org/dids-demystified-hands-intro-dids-btcr-did-method-kim-hamilton-duffy-webinar-5/) <br/>
 [Slides Kim Hamilton 2018](https://docs.google.com/presentation/d/1uOM6F2yArFAM42L_O9WUMHlAP_a8hZg8oTn9he8hv7I/htmlpresent)
+
+### References (partly)
+SSI Meetup Webinar Decentralized Identifiers (DIDs), Drummond Reed: http://ssimeetup.org/decentralized-identifiers-did-fundamental-block-self-sovereign-identity-drummond-reed-webinar-2/<br/>
+DID Draft Specification: https://w3c-ccg.github.io/did-spec/<br/>
+DID Method Registry: https://w3c-ccg.github.io/did-method-registry/<br/>
+How BTCR resolution works, Kim H. Duffy, Christopher Allen, Ryan Grant, Dan Pape: <br/>
+https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-spring2018/blob/master/final-documents/btcr-resolver.pdf<br/>
+Universal Resolver, Markus Sabadello: <br/> https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c<br/>
+Related Libraries:<br/>
+https://github.com/WebOfTrustInfo/btcr-did-tools-js
 
 ## Playground
 [Github page](https://github.com/WebOfTrustInfo/btcr-tx-playground.github.io)<br/>
