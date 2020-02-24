@@ -33,5 +33,7 @@ https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereig
 [Webminar Kim Hamilton DIDs demystified - BTCR](https://ssimeetup.org/dids-demystified-hands-intro-dids-btcr-did-method-kim-hamilton-duffy-webinar-5/)
 
 ## Playground
-https://github.com/WebOfTrustInfo/btcr-tx-playground.github.io
+[Github page](https://github.com/WebOfTrustInfo/btcr-tx-playground.github.io)
+Testsite:<br/>
+https://weboftrustinfo.github.io/btcr-tx-playground.github.io/
 
