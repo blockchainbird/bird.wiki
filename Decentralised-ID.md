@@ -30,10 +30,14 @@ https://www.linkedin.com/company/accredify/
  
 # BTCR
 https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c <br/>
-[Webminar Kim Hamilton DIDs demystified - BTCR](https://ssimeetup.org/dids-demystified-hands-intro-dids-btcr-did-method-kim-hamilton-duffy-webinar-5/)
+[Webminar Kim Hamilton DIDs demystified - BTCR](https://ssimeetup.org/dids-demystified-hands-intro-dids-btcr-did-method-kim-hamilton-duffy-webinar-5/) <br/>
+[Slides Kim Hamilton 2018](https://docs.google.com/presentation/d/1uOM6F2yArFAM42L_O9WUMHlAP_a8hZg8oTn9he8hv7I/htmlpresent)
 
 ## Playground
 [Github page](https://github.com/WebOfTrustInfo/btcr-tx-playground.github.io)<br/>
 Testsite:<br/>
 https://weboftrustinfo.github.io/btcr-tx-playground.github.io/
+
+## Testcases Chris Allan
+https://github.com/w3c-ccg/did-hackathon-2018/blob/master/BTCR-DID-Tests.md
 
