@@ -7,6 +7,8 @@ Design how to practically apply Decentralised ID techniques, describe the How To
 [Christopher Allan's video 2019](https://www.youtube.com/watch?v=2g6KSv1aeuI)<br/>
 [Christopher Allan's video 2020 at Dutch Blockchain Coalition](https://www.youtube.com/watch?v=WlDSMRb_X-s)<br/>
 
+
+
 [Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)<br/>
 The [10 Principles of Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)<br/>
 [DID (Decentralized Identifier)](https://github.com/WebOfTrustInfo/rwot10-buenosaires/blob/master/topics-andadvance-readings/did-primer.md)<br/>
@@ -28,5 +30,5 @@ https://www.linkedin.com/company/accredify/
  
 # BTCR
 https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c
-
+[Webminar Kim Hamilton DIDs demystified - BTCR](https://ssimeetup.org/dids-demystified-hands-intro-dids-btcr-did-method-kim-hamilton-duffy-webinar-5/)
 
