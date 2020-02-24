@@ -17,3 +17,5 @@ Or use this list to go through the Design process:
 ## Project Bird
 [Stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
 
+# Miscellaneous
+https://bitcoin.stackexchange.com/questions/81885/in-simple-terms-what-are-the-major-differences-between-p2wpkh-and-p2wsh-bech32
