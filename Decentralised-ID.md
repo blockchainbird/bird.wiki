@@ -44,6 +44,7 @@ Related Libraries:<br/>
   https://github.com/WebOfTrustInfo/btcr-did-tools-js<br/>
   https://github.com/WebOfTrustInfo/txref-conversion-js<br/>
 ...<br/>
+Dan Pape proposal https://github.com/danpape/bips/blob/Bech32_Encoded_TxRef/bip-0136.mediawiki <br/>
 Blockcerts https://www.blockcerts.org/ <br/>
 W3C Community Credentials Group https://www.w3.org/community/credentials/<br/>
 Internet Identity workshop https://internetidentityworkshop.com/<br/>
