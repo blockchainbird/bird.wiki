@@ -26,5 +26,7 @@ https://opencerts.io trademark patented?
 https://opencerts.io/collaborate:<br/>
 https://www.linkedin.com/company/accredify/
  
+# BTCR
+https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c
 
 
