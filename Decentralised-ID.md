@@ -42,8 +42,9 @@ https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-spring2018/blob/mas
 Universal Resolver, Markus Sabadello: <br/> https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c<br/>
 Related Libraries:<br/>
   https://github.com/WebOfTrustInfo/btcr-did-tools-js<br/>
+  https://github.com/WebOfTrustInfo/txref-conversion-js<br/>
 ...<br/>
-
+Blockcerts https://www.blockcerts.org/ <br/>
 W3C Community Credentials Group https://www.w3.org/community/credentials/<br/>
 Internet Identity workshop https://internetidentityworkshop.com/<br/>
 
