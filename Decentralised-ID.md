@@ -41,7 +41,20 @@ How BTCR resolution works, Kim H. Duffy, Christopher Allen, Ryan Grant, Dan Pape
 https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-spring2018/blob/master/final-documents/btcr-resolver.pdf<br/>
 Universal Resolver, Markus Sabadello: <br/> https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c<br/>
 Related Libraries:<br/>
-https://github.com/WebOfTrustInfo/btcr-did-tools-js
+  https://github.com/WebOfTrustInfo/btcr-did-tools-js<br/>
+...<br/>
+
+W3C Community Credentials Group https://www.w3.org/community/credentials/<br/>
+Internet Identity workshop https://internetidentityworkshop.com/<br/>
+
+Rebooting web of trust http://www.weboftrust.info<br/>
+  Preparatory work<br/>
+  http://www.weboftrust.info/papers.html<br/>
+
+Decentralised Identity Foundation https://identity.foundation/<br/>
+
+
+
 
 ## Playground
 [Github page](https://github.com/WebOfTrustInfo/btcr-tx-playground.github.io)<br/>
@@ -50,6 +63,9 @@ https://weboftrustinfo.github.io/btcr-tx-playground.github.io/
 
 ## Testcases Chris Allan
 https://github.com/w3c-ccg/did-hackathon-2018/blob/master/BTCR-DID-Tests.md
+
+# FullyNoded
+https://threader.app/thread/1192014449818796032
 
 # Miscellaneous 
 https://digitalcredentials.mit.edu/
