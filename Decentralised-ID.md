@@ -68,7 +68,8 @@ https://weboftrustinfo.github.io/btcr-tx-playground.github.io/
 https://github.com/w3c-ccg/did-hackathon-2018/blob/master/BTCR-DID-Tests.md
 
 # FullyNoded
-https://threader.app/thread/1192014449818796032
+https://threader.app/thread/1192014449818796032<br/>
+https://www.youtube.com/watch?v=zRMZJ4pKQ0Q
 
 # Miscellaneous 
 https://digitalcredentials.mit.edu/
