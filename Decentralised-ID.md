@@ -7,8 +7,6 @@ Design how to practically apply Decentralised ID techniques, describe the How To
 [Christopher Allan's video 2019](https://www.youtube.com/watch?v=2g6KSv1aeuI)<br/>
 [Christopher Allan's video 2020 at Dutch Blockchain Coalition](https://www.youtube.com/watch?v=WlDSMRb_X-s)<br/>
 
-
-
 [Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)<br/>
 The [10 Principles of Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)<br/>
 [DID (Decentralized Identifier)](https://github.com/WebOfTrustInfo/rwot10-buenosaires/blob/master/topics-andadvance-readings/did-primer.md)<br/>
@@ -53,3 +51,5 @@ https://weboftrustinfo.github.io/btcr-tx-playground.github.io/
 ## Testcases Chris Allan
 https://github.com/w3c-ccg/did-hackathon-2018/blob/master/BTCR-DID-Tests.md
 
+# Miscellaneous 
+https://digitalcredentials.mit.edu/
