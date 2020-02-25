@@ -70,6 +70,7 @@ https://github.com/w3c-ccg/did-hackathon-2018/blob/master/BTCR-DID-Tests.md
 https://threader.app/thread/1192014449818796032<br/>
 HD Multisig Cold Storage using Bitcoin Core and Fully Noded https://www.youtube.com/watch?v=zRMZJ4pKQ0Q<br/>
 FullyNoded and Coldcard Airgapped Spending with your own Full Node https://www.youtube.com/watch?v=WqKEPpSky2g <br/>
+Fully Noded Tutorial - Import your Coldcard Wallet xpub into your Full Node as a watch-only wallet https://www.youtube.com/watch?v=o1O7x4J0mvA <br/>
 
 # Miscellaneous 
 https://digitalcredentials.mit.edu/
