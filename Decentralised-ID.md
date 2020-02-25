@@ -43,7 +43,6 @@ Universal Resolver, Markus Sabadello: <br/> https://medium.com/decentralized-ide
 Related Libraries:<br/>
   https://github.com/WebOfTrustInfo/btcr-did-tools-js<br/>
   https://github.com/WebOfTrustInfo/txref-conversion-js<br/>
-...<br/>
 BTCR uses tx references that deviate from Bech32 Encoded Transaction Position References https://github.com/w3c-ccg/didm-btcr/issues/1<br/>
 Dan Pape proposal https://github.com/danpape/bips/blob/Bech32_Encoded_TxRef/bip-0136.mediawiki <br/>
 Blockcerts https://www.blockcerts.org/ <br/>
