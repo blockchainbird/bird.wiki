@@ -71,6 +71,8 @@ https://threader.app/thread/1192014449818796032<br/>
 HD Multisig Cold Storage using Bitcoin Core and Fully Noded https://www.youtube.com/watch?v=zRMZJ4pKQ0Q<br/>
 FullyNoded and Coldcard Airgapped Spending with your own Full Node https://www.youtube.com/watch?v=WqKEPpSky2g <br/>
 Fully Noded Tutorial - Import your Coldcard Wallet xpub into your Full Node as a watch-only wallet https://www.youtube.com/watch?v=o1O7x4J0mvA <br/>
+0:02 / 4:14
+How to Authenticate with Tor V3 using StandUp and FullyNoded - Easily secure your remote connection https://www.youtube.com/watch?v=pSm2VftTCBI <br/>
 
 # Miscellaneous 
 https://digitalcredentials.mit.edu/
