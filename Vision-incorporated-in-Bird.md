@@ -85,8 +85,8 @@ Open public blockchain implies **no censorship allowed**
 ## Wallet
 ### CRUD
 #### Create
-**Action:** Create with peppered 'group key'\
-**Result:** Wallet Proofer-Device-ID created and backup seed available
+**Action:** Create DID\
+**Result:** Wallet Proofer-ID created and backup seed available
 
 **Action:** Backup seed\
 **Result:** 3 copies on 2 different media and 1 other geo location
@@ -117,6 +117,16 @@ Open public blockchain implies **no censorship allowed**
 
 **Action:** Wipe seed in backup-locations and wipe Wallet device\
 **Result:** Wallet device reusable and Proofer-Device-ID deleted
+
+**Action:** Priv Key stolen by Adversary, no backup, and DID abused, but not revoked by Adversary\
+**Result:** New DID extra and social recovery (If multisign: DAO decision to revoke compromised priv key)
+
+**Action:** Priv Key copied by Adversary, backup available to original holder\
+**Result:** New DID, revoke compromised key as soon as possible
+
+**Action:** Priv Key lost, so no back up, no abuse yet\
+**Result:** New DID, time lock should revoke the lost priv key
+
 
 ## Organization
 ### CRUD
