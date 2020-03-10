@@ -91,8 +91,11 @@ Open public blockchain implies **no censorship allowed**
 **Action:** Backup seed\
 **Result:** 3 copies on 2 different media and 1 other geo location
 
-**Action:** Restore seed :  buy a little Crypto -> restore seed on same device -> check public keys / balance\
-**Result:** Wallet Proofer-Device-ID with tested restored seed
+**Action:** Restore seed initially :  buy a little Crypto -> restore seed on same device -> check public keys / balance\
+**Result:** Wallet Proofer-ID with tested restored seed
+
+**Action:** Restore seed after inaccessibility:  restore seed -> check public keys / balance / DID \
+**Result:** Wallet Proofer-ID with tested restored seed
 
 **Action:** Sign transaction\
 **Result:** Raw transaction 
@@ -106,14 +109,14 @@ Open public blockchain implies **no censorship allowed**
 
 #### Update
 **Action:** Change Role in wallet? \
-**Result:** Proofer-Device-ID updated?
+**Result:** Proofer-ID gets an extra attestation, zero or more attestation withdrawn
 
-**Action:** Kill switch Role in Wallet device\
-**Result:** Proofer-Device-ID role withdrawn by Organisation
+**Action:** "Soft kill" switch Role in Wallet\
+**Result:** Virtual credential attested by Organisation withdrawn (revoked) from Proofer-ID 
 
 #### Delete
-**Action:** Wipe device\
-**Result:** Wallet device reusable
+**Action:** Revoke keys, Wipe Wallet\
+**Result:** DID revoked
 
 **Action:** Wipe seed in backup-locations and wipe Wallet device\
 **Result:** Wallet device reusable and Proofer-Device-ID deleted
