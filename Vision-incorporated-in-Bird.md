@@ -143,8 +143,12 @@ Open public blockchain implies **no censorship allowed**
 ![](https://i.ibb.co/b2hn0Fs/Notary-Create-new-org-volunteer.png)
 
 #### Read
+Action: Revoke virtual credential
+Result: Delete
 
 #### Update
+Action: Revoke virtual credential
+Result: Delete
 
 #### Delete
 **Action:** Request for attestation from (legal?) representatives of the organisation\
