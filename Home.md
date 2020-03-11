@@ -13,6 +13,7 @@ Or use this list to go through the Design process:
 3. [Vision incorporated in Bird](https://github.com/blockchainbird/bird/wiki/Vision-incorporated-in-Bird)
 4. [Entity Relationship Model](https://github.com/blockchainbird/bird/wiki/Entity-Relationship-Model-and-Flowchart)
 5. [Decentralised ID](https://github.com/blockchainbird/bird/wiki/Decentralised-ID)
+6. [Technical Design](https://github.com/blockchainbird/bird/wiki/Technical-design)
 
 ## Project Bird
 [Stages of development](https://github.com/blockchainbird/bird/wiki/Stages-of-development)
