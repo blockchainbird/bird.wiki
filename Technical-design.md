@@ -15,6 +15,10 @@ Time administration: Clockify <br/>
 ## Aragon / DAO Stack
 ## FullyNoded
 
+https://ibb.co/qdSTvqT
+https://ibb.co/p3Kb3sy
+https://ibb.co/V35QRLm
+
 https://i.ibb.co/Cn9mnX2/DIDBtcr-resolver-create-tx.png
 
 https://i.ibb.co/Trdb6wL/DIDBtcr-resolver-update-tx.png
