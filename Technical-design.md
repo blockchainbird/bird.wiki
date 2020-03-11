@@ -14,13 +14,9 @@ Time administration: Clockify <br/>
 ## Docker containers
 ## Aragon / DAO Stack
 ## FullyNoded
+![](https://i.ibb.co/Cn9mnX2/DIDBtcr-resolver-create-tx.png)
 
-https://ibb.co/qdSTvqT
-https://ibb.co/p3Kb3sy
-https://ibb.co/V35QRLm
 
-https://i.ibb.co/Cn9mnX2/DIDBtcr-resolver-create-tx.png
+![](https://i.ibb.co/Trdb6wL/DIDBtcr-resolver-update-tx.png)
 
-https://i.ibb.co/Trdb6wL/DIDBtcr-resolver-update-tx.png
-
-https://i.ibb.co/zrMqz9q/DIDBtcr-resolver.png
+![](https://i.ibb.co/zrMqz9q/DIDBtcr-resolver.png)
