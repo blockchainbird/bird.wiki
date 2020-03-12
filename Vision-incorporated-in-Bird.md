@@ -82,6 +82,42 @@ Open public blockchain implies **no censorship allowed**
 
 `Volunteering is quite different from non-commiting. To volunteer could imply mandatory choices and activities.`
 
+### Level playing field
+Bird supports equal chances among participants. Whether that concern a Trust Network, a family, a town, a society or the world as a whole. One of the main concerns nowadays is the lack of a level playing field. Rich get richer, the poor get poorer. Rights can be bought one way or another by the biggest, the most powerful, the richest.
+Individual actors are able to hide behind the virtual walls of giant organisations. On behalf of those centralised powers staff and management with hardly any skin in the game send no-reply mails or hard-copy mail with steering and often unfair content to helpless people, that have to follow all the guidelines and surrender their beliefs, their time and their wallet.
+
+Nowadays, citizens find themselves in an unfair, highly centralised, thoroughly globalised world where they've lost control over their identity, their values. Large organisations rule and pay no taxes. Their leaders bathe in wealth, are uncatchable and go unpunished for their often criminal behavior, that at least is morally despised by the vast majority of people wanting to live in peace with each other. 
+
+What can we do. How to get rid of the mentally disordered people in indefeasible positions at centralised power strongholds. We (normal sociable people) outnumber those villains largely, but we haven't been able to isolate them and neutralise their behavior.
+
+Bird brings individual control back and establishes a more levelled playing field among actors, regardless their position, their power, their money. 
+Step by step, one self sovereignly managed virtual ID and every virtual credential at a time, Bird and DID schemes in general "fight" to get our basic digital human rights back.
+
+### Choices
+
+There are several digital reference to identity that can be self sovereignly controlled. The mix of those digital representation of one identity and collection over time determines the level of equality among actors in Trust Networks.
+
+#### Decentralised ID
+Anyone can `Read` anyones virtual identity expressed in a DID scheme
+Anyone can `Create` a DID
+Anyone can `Update` and `Delete*` a DID
+
+#### DDO DID Documents
+
+#### Virtual Credentials, receiving
+
+##### From inside Trust Network
+
+##### From outside Trust Network
+
+#### Virtual Credentials, handing out
+
+##### To inside Trust Network
+
+##### To outside Trust Network
+
+
+
 ## Wallet
 ### CRUD
 #### Create
