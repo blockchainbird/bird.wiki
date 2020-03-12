@@ -83,7 +83,7 @@ Open public blockchain implies **no censorship allowed**
 `Volunteering is quite different from non-commiting. To volunteer could imply mandatory choices and activities.`
 
 ### Level playing field
-Bird supports equal chances among participants. Whether that concern a Trust Network, a family, a town, a society or the world as a whole. One of the main concerns nowadays is the lack of a level playing field. Rich get richer, the poor get poorer. Rights can be bought one way or another by the biggest, the most powerful, the richest.
+Bird supports **equivalency and equal chances** among participants, regardless whether that applies to a Trust Network, a family, a town, a society or the world as a whole. One of the main concerns nowadays is the lack of a level playing field. Rich get richer, the poor get poorer. Rights can be bought one way or another by the biggest, the most powerful, the richest.
 Individual actors are able to hide behind the virtual walls of giant organisations. On behalf of those centralised powers staff and management with hardly any skin in the game send no-reply mails or hard-copy mail with steering and often unfair content to helpless people, that have to follow all the guidelines and surrender their beliefs, their time and their wallet.
 
 Nowadays, citizens find themselves in an unfair, highly centralised, thoroughly globalised world where they've lost control over their identity, their values. Large organisations rule and pay no taxes. Their leaders bathe in wealth, are uncatchable and go unpunished for their often criminal behavior, that at least is morally despised by the vast majority of people wanting to live in peace with each other. 
