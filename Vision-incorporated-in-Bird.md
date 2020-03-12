@@ -97,25 +97,30 @@ Step by step, one self sovereignly managed virtual ID and every virtual credenti
 
 There are several digital reference to identity that can be self sovereignly controlled. The mix of those digital representation of one identity and collection over time determines the level of equality among actors in Trust Networks.
 
+[](https://i.ibb.co/YXJYkQT/Access-rights-level-playing-field-Bird.jpg)
+
 #### Decentralised ID
-Anyone can `Read` anyones virtual identity expressed in a DID scheme
-Anyone can `Create` a DID
-Anyone can `Update` and `Delete*` a DID
+1. Anyone can `Read` anyones virtual identity expressed in a DID scheme
+2. Anyone can `Create` a DID
+3. Anyone can `Update` and `Delete*` his own DID
+'*In practise `Delete` means `Revoke`
 
 #### DDO DID Documents
+1. Anyone with a DID can `Create` a DDO
+2. Anyone can `Update` and `Delete` his own DDO, and can `Revoke` the reference to the DDO by `Revoking`the related DID 
+3. Anyone with access rights can `Read` and `Delete` DDOs, and can `Revoke` its own VC's that were handed out in the past regarding DDOs 
 
 #### Virtual Credentials, receiving
 
-##### From inside Trust Network
+##### From inside Trust Network (in picture "VCI")
 
-##### From outside Trust Network
+##### From outside Trust Network (in picture "VCE")
 
 #### Virtual Credentials, handing out
 
 ##### To inside Trust Network
 
 ##### To outside Trust Network
-
 
 
 ## Wallet
@@ -166,6 +171,9 @@ Anyone can `Update` and `Delete*` a DID
 **Action:** Priv Key lost, so no back up, no abuse yet\
 **Result:** New DID, time lock should revoke the lost priv key
 
+Note that these are the _current design decisions _for Bird. Time will tell what changes and what stays the same.
+To allow **external** people a view on **internal** virtual credentials could be a configurable parameter of Bird: a Trust Network decides how their protocol should be.
+And again: Bird is open source software, so feel free to implement and roll out your own system if we deviate too much from a certain vision. 
 
 ## Organization
 ### CRUD
