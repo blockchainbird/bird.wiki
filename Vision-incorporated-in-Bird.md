@@ -97,7 +97,7 @@ Step by step, one self sovereignly managed virtual ID and every virtual credenti
 
 There are several digital reference to identity that can be self sovereignly controlled. The mix of those digital representation of one identity and collection over time determines the level of equality among actors in Trust Networks.
 
-[](https://i.ibb.co/YXJYkQT/Access-rights-level-playing-field-Bird.jpg)
+![Outside actors and DIDs inside Trust Network](https://i.ibb.co/YXJYkQT/Access-rights-level-playing-field-Bird.jpg)
 
 #### Decentralised ID
 1. Anyone can `Read` anyones virtual identity expressed in a DID scheme
