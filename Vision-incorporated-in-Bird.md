@@ -109,19 +109,41 @@ There are several digital reference to identity that can be self sovereignly con
 1. Anyone with a DID can `Create` a DDO
 2. Anyone can `Update` and `Delete` his own DDO, and can `Revoke` the reference to the DDO by `Revoking`the related DID 
 3. Anyone with access rights can `Read` and `Delete` DDOs, and can `Revoke` its own VC's that were handed out in the past regarding DDOs 
+4. anyone who controls his DDO 
+5. Anyone can dismiss a DDO (soft `Revocation`) within their own context
 
 #### Virtual Credentials, receiving
+1. Any SSI can collect (`Read`) attestations from other DIDs: Virtual Credentials.
+2. Any SSI can collect (`Update`) new attestations, to create valuable context and collect proofs: Virtual Credentials in context offered.
+3. Anyone can dismiss a VC (soft `Revocation`) within their own context.
+
+> Example: A car rental could reject a certain type of VC used by one or more of their customers.
 
 ##### From inside Trust Network (in picture "VCI")
+1. Any SSI **who has a DID in the TN** can collect (`Read`) attestations from other DIDs in the Trust Network: Virtual Credentials Internally attested. The context of these credential might largely be the topic of - and the roles within a Trust Network. 
+2. By default: Any SSI from outside the Trust Network is not allowed to see valuable information for inside. It is a level playing field: you have to enter the TN and behave according to the viable protocol of the network to enjoy the inside information.
+
+> Example: A farmer could attest that a certain transporter has left the farm with certain amounts of goods on his trailer. This VC is available to anyone within the TN and to no one outside the Trust Network.
+
 
 ##### From outside Trust Network (in picture "VCE")
+Any SSI can collect (`Read`) attestations from outside organisations: Virtual Credentials Externally attested. Often these credentials are time stamped credentials for authentication purposes. Are you really who you say you are?
+
+> Example: A producers might key be compromised. The government could attest that the one that is using the key to sign the receipt of raw materials really is the person that accepted that role in the Trust Network a while ago. 
+This VC is available to anyone, however encrypted. The issuer has to provide context and access in an outsider wants to access that External VC.
 
 #### Virtual Credentials, handing out
+Any SSI can give out (`Create`) attestations to other DIDs: Virtual Credentials.
 
 ##### To inside Trust Network
+Anyone within the TN can enjoy the credential at face value. If it is encrypted or issued to some DID specifically, that the real value of the information is not provided. The VC has to be amended with access rights.
 
 ##### To outside Trust Network
+Be aware anyone (also the outside world) can see the information at face value. If it is encrypted, no worries.
 
+Note that these are the _current design decisions _for Bird. Time will tell what changes and what stays the same.
+To allow **external** people a view on **internal** virtual credentials could be a configurable parameter of Bird: a Trust Network decides how their protocol should be.
+And again: Bird is open source software, so feel free to implement and roll out your own system if we deviate too much from a certain vision. 
 
 ## Wallet
 ### CRUD
@@ -170,10 +192,6 @@ There are several digital reference to identity that can be self sovereignly con
 
 **Action:** Priv Key lost, so no back up, no abuse yet\
 **Result:** New DID, time lock should revoke the lost priv key
-
-Note that these are the _current design decisions _for Bird. Time will tell what changes and what stays the same.
-To allow **external** people a view on **internal** virtual credentials could be a configurable parameter of Bird: a Trust Network decides how their protocol should be.
-And again: Bird is open source software, so feel free to implement and roll out your own system if we deviate too much from a certain vision. 
 
 ## Organization
 ### CRUD
